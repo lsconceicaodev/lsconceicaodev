@@ -36,14 +36,8 @@ Possuo experiência inicial (Front-end e Back-end) e estou buscando ativamente m
 
 ## 📂 Principais Projetos
 
-* **[Amigo Secreto]**: Descrição: Website responsivo e moderno feito com HTML, CSS e JavaScript puro (Vanilla JS).
-    * **Link:** [Amigo Secreto](https://github.com/lsconceicao/amigosecreto.git)
-
----
-
-## 📈 Minha Atividade no GitHub
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lsconceicaodev&theme=dracula&hide_border=true)](https://github.com/lsconceicaodev)
+* **[TOTVS Protheus ERP]**: Laboratório prático de estudos voltado ERP TOTVS Protheus c/ SQLite.
+    * **Link:** [TOTVS Protheus ERP](https://github.com/lsconceicaodev/protheus-integration-data-lab.git)
 
 ---
 
@@ -52,4 +46,3 @@ Possuo experiência inicial (Front-end e Back-end) e estou buscando ativamente m
 Estou sempre aberto a novas conexões e desafios.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-santos-b44832192/{:target="_blank"})
-[![E-mail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucassantostwo@gmail.com)
